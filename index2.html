@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Responsive Image Gallery</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <h1>Image Gallery</h1>
+        <div class="controls">
+            <input type="text" id="imageUrl" placeholder="Enter image URL">
+            <button id="addImageBtn">Add Image</button>
+        </div>
+    </header>
+
+    <!-- Message -->
+    <p id="emptyMessage">No Images Available</p>
+
+    <!-- Gallery -->
+    <div class="gallery" id="gallery"></div>
+
+    <!-- Modal -->
+    <div class="modal" id="modal">
+        <span id="closeBtn">&times;</span>
+        <img id="modalImage">
+    </div>
+
+    <script src="script2.js"></script>
+</body>
+</html>
